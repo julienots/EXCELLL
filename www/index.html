@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0B0B0C">
   <meta name="description" content="SuperEssence Sheets — le tableur des coachs sportifs, par SuperEssence Studio">
   <title>SuperEssence Sheets</title>
+  <link rel="stylesheet" href="css/coach.css">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="img/icon-192.png">
   <link rel="stylesheet" href="css/app.css">
@@ -26,10 +27,11 @@
     </header>
     <div class="home-body">
       <div class="hero">
-        <h1>Le tableur des <em>coachs</em>.</h1>
-        <p>Programmes, suivis, charges, allures : un vrai tableur, taillé pour le sport.</p>
+        <h1>Mon espace <em>coach</em></h1>
+        <p>Prépare ta séance, note tes séries et retrouve tes classeurs.</p>
         <div class="hero-actions">
-          <button class="btn primary" data-act="wizard"></button>
+          <button class="btn primary" id="startSession">Saisir une séance</button>
+          <button class="btn" data-act="wizard"></button>
           <button class="btn" data-act="newBlank"></button>
           <button class="btn" data-act="import"></button>
         </div>
@@ -37,6 +39,7 @@
       <h2 class="sec-title">Modèles</h2>
       <div id="tplGrid" class="tpl-grid"></div>
       <h2 class="sec-title">Mes classeurs <span id="fileCount"></span></h2>
+      <div class="coach-library"><input id="bookSearch" type="search" aria-label="Rechercher un classeur" placeholder="Rechercher un classeur"><select id="bookOrder" aria-label="Trier les classeurs"><option value="recent">Plus récents</option><option value="name">Nom de A à Z</option></select></div><p id="noMatch" hidden>Aucun classeur correspondant.</p>
       <div id="fileList" class="file-list"></div>
       <footer class="home-foot">SuperEssence Sheets · une application <b>SuperEssence Studio</b></footer>
     </div>
@@ -91,6 +94,7 @@
   <script src="js/ui.js"></script>
   <script src="js/io.js"></script>
   <script src="js/actions.js"></script>
+  <script src="js/coach.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
